@@ -9,7 +9,7 @@
 
 [![Willy, a tiny robot for your Windows laptop](assets/share.png)](https://edewemund.github.io/willy/)
 
-**[Download Willy 2.1](https://github.com/edewemund/willy/releases/download/v2.1/Willy-2.1.zip)** (50 MB) or **[see the website and video](https://edewemund.github.io/willy/)**
+**[Download Willy 2.1.1](https://github.com/edewemund/willy/releases/download/v2.1.1/Willy-2.1.1.zip)** (50 MB) or **[see the website and video](https://edewemund.github.io/willy/)**
 
 We spend whole days on our laptops, often by ourselves. I made Willy so there's always somebody there. It sits on your screen, helps with small jobs, and plays basketball when it gets bored.
 
@@ -23,7 +23,7 @@ We spend whole days on our laptops, often by ourselves. I made Willy so there's 
 
 ## Install
 
-1. [Download the zip](https://github.com/edewemund/willy/releases/download/v2.1/Willy-2.1.zip), right-click it and choose **Extract All**.
+1. [Download the zip](https://github.com/edewemund/willy/releases/download/v2.1.1/Willy-2.1.1.zip), right-click it and choose **Extract All**.
 2. Put the Willy folder somewhere it can stay, such as Documents.
 3. Open the folder and double-click **Willy**. It offers to put its icon on your Desktop and in the Start menu.
 
