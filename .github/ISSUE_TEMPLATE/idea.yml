@@ -1,0 +1,10 @@
+name: I have an idea
+description: Suggest something Willy could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Willy do?
+    validations:
+      required: true

@@ -1,0 +1,26 @@
+name: Something is broken
+description: Tell me what went wrong with Willy
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this, so please leave out passwords, private files and personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did Willy do?
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Which Windows do you have?
+      options: [Windows 11, Windows 10, Not sure]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Willy version
+      placeholder: "2.0"
